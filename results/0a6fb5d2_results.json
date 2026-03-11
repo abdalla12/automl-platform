@@ -1,0 +1,754 @@
+{
+  "run_id": "0a6fb5d2",
+  "dataset_name": "demo_customer_churn.csv",
+  "profile": {
+    "n_rows": 2020,
+    "n_columns": 15,
+    "columns": [
+      "gender",
+      "senior_citizen",
+      "partner",
+      "tenure",
+      "internet_service",
+      "online_security",
+      "tech_support",
+      "contract_length",
+      "payment_method",
+      "monthly_charges",
+      "total_charges",
+      "num_support_calls",
+      "num_referrals",
+      "streaming_hours",
+      "churn"
+    ],
+    "dtypes": {
+      "gender": "str",
+      "senior_citizen": "int64",
+      "partner": "str",
+      "tenure": "float64",
+      "internet_service": "str",
+      "online_security": "str",
+      "tech_support": "str",
+      "contract_length": "int64",
+      "payment_method": "str",
+      "monthly_charges": "float64",
+      "total_charges": "float64",
+      "num_support_calls": "int64",
+      "num_referrals": "int64",
+      "streaming_hours": "float64",
+      "churn": "int64"
+    },
+    "numeric_columns": [
+      "senior_citizen",
+      "tenure",
+      "contract_length",
+      "monthly_charges",
+      "total_charges",
+      "num_support_calls",
+      "num_referrals",
+      "streaming_hours",
+      "churn"
+    ],
+    "categorical_columns": [
+      "gender",
+      "partner",
+      "internet_service",
+      "online_security",
+      "tech_support",
+      "payment_method"
+    ],
+    "missing_counts": {
+      "gender": 0,
+      "senior_citizen": 0,
+      "partner": 0,
+      "tenure": 36,
+      "internet_service": 0,
+      "online_security": 0,
+      "tech_support": 0,
+      "contract_length": 0,
+      "payment_method": 0,
+      "monthly_charges": 39,
+      "total_charges": 0,
+      "num_support_calls": 0,
+      "num_referrals": 0,
+      "streaming_hours": 41,
+      "churn": 0
+    },
+    "missing_pct": {
+      "gender": 0.0,
+      "senior_citizen": 0.0,
+      "partner": 0.0,
+      "tenure": 1.78,
+      "internet_service": 0.0,
+      "online_security": 0.0,
+      "tech_support": 0.0,
+      "contract_length": 0.0,
+      "payment_method": 0.0,
+      "monthly_charges": 1.93,
+      "total_charges": 0.0,
+      "num_support_calls": 0.0,
+      "num_referrals": 0.0,
+      "streaming_hours": 2.03,
+      "churn": 0.0
+    },
+    "total_missing_pct": 0.38,
+    "duplicated_rows": 20,
+    "cardinality": {
+      "gender": 2,
+      "senior_citizen": 2,
+      "partner": 2,
+      "tenure": 71,
+      "internet_service": 3,
+      "online_security": 2,
+      "tech_support": 2,
+      "contract_length": 3,
+      "payment_method": 4,
+      "monthly_charges": 1800,
+      "total_charges": 1999,
+      "num_support_calls": 9,
+      "num_referrals": 7,
+      "streaming_hours": 478,
+      "churn": 2
+    },
+    "numeric_stats": {
+      "senior_citizen": {
+        "count": 2020.0,
+        "mean": 0.1248,
+        "std": 0.3305,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      },
+      "tenure": {
+        "count": 1984.0,
+        "mean": 35.2389,
+        "std": 20.4938,
+        "min": 1.0,
+        "25%": 17.0,
+        "50%": 35.0,
+        "75%": 53.0,
+        "max": 71.0
+      },
+      "contract_length": {
+        "count": 2020.0,
+        "mean": 9.8748,
+        "std": 9.2805,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 12.0,
+        "75%": 12.0,
+        "max": 24.0
+      },
+      "monthly_charges": {
+        "count": 1981.0,
+        "mean": 69.8675,
+        "std": 28.7828,
+        "min": 20.0,
+        "25%": 45.1,
+        "50%": 70.48,
+        "75%": 94.86,
+        "max": 119.89
+      },
+      "total_charges": {
+        "count": 2020.0,
+        "mean": 2336.6825,
+        "std": 1790.1687,
+        "min": 24.11,
+        "25%": 890.3075,
+        "50%": 1906.85,
+        "75%": 3458.785,
+        "max": 8479.14
+      },
+      "num_support_calls": {
+        "count": 2020.0,
+        "mean": 1.9752,
+        "std": 1.4017,
+        "min": 0.0,
+        "25%": 1.0,
+        "50%": 2.0,
+        "75%": 3.0,
+        "max": 8.0
+      },
+      "num_referrals": {
+        "count": 2020.0,
+        "mean": 1.0257,
+        "std": 1.0181,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 1.0,
+        "75%": 2.0,
+        "max": 6.0
+      },
+      "streaming_hours": {
+        "count": 1979.0,
+        "mean": 15.6273,
+        "std": 15.9865,
+        "min": 0.0,
+        "25%": 4.6,
+        "50%": 10.6,
+        "75%": 20.8,
+        "max": 134.4
+      },
+      "churn": {
+        "count": 2020.0,
+        "mean": 0.1901,
+        "std": 0.3925,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      }
+    },
+    "correlation_matrix": {
+      "senior_citizen": {
+        "senior_citizen": 1.0,
+        "tenure": -0.011,
+        "contract_length": 0.0028,
+        "monthly_charges": 0.0118,
+        "total_charges": 0.0061,
+        "num_support_calls": -0.0211,
+        "num_referrals": 0.0022,
+        "streaming_hours": -0.0069,
+        "churn": 0.0004
+      },
+      "tenure": {
+        "senior_citizen": -0.011,
+        "tenure": 1.0,
+        "contract_length": -0.0102,
+        "monthly_charges": 0.0062,
+        "total_charges": 0.769,
+        "num_support_calls": -0.0166,
+        "num_referrals": 0.0012,
+        "streaming_hours": -0.0393,
+        "churn": -0.0804
+      },
+      "contract_length": {
+        "senior_citizen": 0.0028,
+        "tenure": -0.0102,
+        "contract_length": 1.0,
+        "monthly_charges": -0.0174,
+        "total_charges": -0.0161,
+        "num_support_calls": 0.0257,
+        "num_referrals": 0.0203,
+        "streaming_hours": 0.0242,
+        "churn": -0.16
+      },
+      "monthly_charges": {
+        "senior_citizen": 0.0118,
+        "tenure": 0.0062,
+        "contract_length": -0.0174,
+        "monthly_charges": 1.0,
+        "total_charges": 0.5538,
+        "num_support_calls": -0.0373,
+        "num_referrals": -0.0032,
+        "streaming_hours": -0.0053,
+        "churn": 0.1001
+      },
+      "total_charges": {
+        "senior_citizen": 0.0061,
+        "tenure": 0.769,
+        "contract_length": -0.0161,
+        "monthly_charges": 0.5538,
+        "total_charges": 1.0,
+        "num_support_calls": -0.0238,
+        "num_referrals": 0.0091,
+        "streaming_hours": -0.0308,
+        "churn": 0.0056
+      },
+      "num_support_calls": {
+        "senior_citizen": -0.0211,
+        "tenure": -0.0166,
+        "contract_length": 0.0257,
+        "monthly_charges": -0.0373,
+        "total_charges": -0.0238,
+        "num_support_calls": 1.0,
+        "num_referrals": 0.0057,
+        "streaming_hours": 0.0264,
+        "churn": 0.0941
+      },
+      "num_referrals": {
+        "senior_citizen": 0.0022,
+        "tenure": 0.0012,
+        "contract_length": 0.0203,
+        "monthly_charges": -0.0032,
+        "total_charges": 0.0091,
+        "num_support_calls": 0.0057,
+        "num_referrals": 1.0,
+        "streaming_hours": 0.0008,
+        "churn": -0.0048
+      },
+      "streaming_hours": {
+        "senior_citizen": -0.0069,
+        "tenure": -0.0393,
+        "contract_length": 0.0242,
+        "monthly_charges": -0.0053,
+        "total_charges": -0.0308,
+        "num_support_calls": 0.0264,
+        "num_referrals": 0.0008,
+        "streaming_hours": 1.0,
+        "churn": -0.025
+      },
+      "churn": {
+        "senior_citizen": 0.0004,
+        "tenure": -0.0804,
+        "contract_length": -0.16,
+        "monthly_charges": 0.1001,
+        "total_charges": 0.0056,
+        "num_support_calls": 0.0941,
+        "num_referrals": -0.0048,
+        "streaming_hours": -0.025,
+        "churn": 1.0
+      }
+    },
+    "high_correlation_pairs": [],
+    "categorical_stats": {
+      "gender": {
+        "unique": 2,
+        "top": "Male",
+        "top_freq": 1036,
+        "value_counts": {
+          "Male": 1036,
+          "Female": 984
+        }
+      },
+      "partner": {
+        "unique": 2,
+        "top": "No",
+        "top_freq": 1042,
+        "value_counts": {
+          "No": 1042,
+          "Yes": 978
+        }
+      },
+      "internet_service": {
+        "unique": 3,
+        "top": "Fiber optic",
+        "top_freq": 888,
+        "value_counts": {
+          "Fiber optic": 888,
+          "DSL": 713,
+          "No": 419
+        }
+      },
+      "online_security": {
+        "unique": 2,
+        "top": "No",
+        "top_freq": 1221,
+        "value_counts": {
+          "No": 1221,
+          "Yes": 799
+        }
+      },
+      "tech_support": {
+        "unique": 2,
+        "top": "No",
+        "top_freq": 1368,
+        "value_counts": {
+          "No": 1368,
+          "Yes": 652
+        }
+      },
+      "payment_method": {
+        "unique": 4,
+        "top": "Electronic check",
+        "top_freq": 709,
+        "value_counts": {
+          "Electronic check": 709,
+          "Bank transfer": 527,
+          "Mailed check": 410,
+          "Credit card": 374
+        }
+      }
+    },
+    "target_column": "churn",
+    "task_type": "classification",
+    "class_balance": {
+      "0": 1636,
+      "1": 384
+    },
+    "class_imbalance_ratio": 80.99,
+    "memory_usage_mb": 0.77
+  },
+  "cleaning_log": {
+    "steps": [
+      {
+        "action": "remove_duplicates",
+        "rows_removed": 20
+      },
+      {
+        "action": "impute_numeric",
+        "details": [
+          {
+            "column": "tenure",
+            "strategy": "median",
+            "value": 35.0
+          },
+          {
+            "column": "monthly_charges",
+            "strategy": "median",
+            "value": 70.31
+          },
+          {
+            "column": "streaming_hours",
+            "strategy": "median",
+            "value": 10.6
+          }
+        ]
+      },
+      {
+        "action": "clip_outliers_iqr",
+        "details": [
+          {
+            "column": "total_charges",
+            "outliers_clipped": 17
+          },
+          {
+            "column": "num_support_calls",
+            "outliers_clipped": 8
+          },
+          {
+            "column": "num_referrals",
+            "outliers_clipped": 1
+          },
+          {
+            "column": "streaming_hours",
+            "outliers_clipped": 117
+          }
+        ]
+      },
+      {
+        "action": "encode_categoricals",
+        "details": [
+          {
+            "column": "gender",
+            "strategy": "one_hot",
+            "new_columns": [
+              "gender_Male"
+            ]
+          },
+          {
+            "column": "partner",
+            "strategy": "one_hot",
+            "new_columns": [
+              "partner_Yes"
+            ]
+          },
+          {
+            "column": "internet_service",
+            "strategy": "one_hot",
+            "new_columns": [
+              "internet_service_Fiber optic",
+              "internet_service_No"
+            ]
+          },
+          {
+            "column": "online_security",
+            "strategy": "one_hot",
+            "new_columns": [
+              "online_security_Yes"
+            ]
+          },
+          {
+            "column": "tech_support",
+            "strategy": "one_hot",
+            "new_columns": [
+              "tech_support_Yes"
+            ]
+          },
+          {
+            "column": "payment_method",
+            "strategy": "one_hot",
+            "new_columns": [
+              "payment_method_Credit card",
+              "payment_method_Electronic check",
+              "payment_method_Mailed check"
+            ]
+          }
+        ]
+      }
+    ],
+    "original_shape": [
+      2020,
+      15
+    ],
+    "final_shape": [
+      2000,
+      18
+    ],
+    "columns_removed": [
+      "tech_support",
+      "payment_method",
+      "partner",
+      "internet_service",
+      "online_security",
+      "gender"
+    ],
+    "label_mappings": {}
+  },
+  "feature_engineering_log": {
+    "steps": [
+      {
+        "action": "interaction_features",
+        "count": 45,
+        "features": [
+          "senior_citizen_x_tenure",
+          "senior_citizen_x_contract_length",
+          "senior_citizen_x_monthly_charges",
+          "senior_citizen_x_total_charges",
+          "senior_citizen_x_num_support_calls",
+          "senior_citizen_x_num_referrals",
+          "senior_citizen_x_streaming_hours",
+          "senior_citizen_x_gender_Male",
+          "senior_citizen_x_partner_Yes",
+          "tenure_x_contract_length",
+          "tenure_x_monthly_charges",
+          "tenure_x_total_charges",
+          "tenure_x_num_support_calls",
+          "tenure_x_num_referrals",
+          "tenure_x_streaming_hours",
+          "tenure_x_gender_Male",
+          "tenure_x_partner_Yes",
+          "contract_length_x_monthly_charges",
+          "contract_length_x_total_charges",
+          "contract_length_x_num_support_calls"
+        ]
+      },
+      {
+        "action": "ratio_features",
+        "count": 28,
+        "features": [
+          "senior_citizen_div_tenure",
+          "senior_citizen_div_contract_length",
+          "senior_citizen_div_monthly_charges",
+          "senior_citizen_div_total_charges",
+          "senior_citizen_div_num_support_calls",
+          "senior_citizen_div_num_referrals",
+          "senior_citizen_div_streaming_hours",
+          "tenure_div_contract_length",
+          "tenure_div_monthly_charges",
+          "tenure_div_total_charges",
+          "tenure_div_num_support_calls",
+          "tenure_div_num_referrals",
+          "tenure_div_streaming_hours",
+          "contract_length_div_monthly_charges",
+          "contract_length_div_total_charges",
+          "contract_length_div_num_support_calls",
+          "contract_length_div_num_referrals",
+          "contract_length_div_streaming_hours",
+          "monthly_charges_div_total_charges",
+          "monthly_charges_div_num_support_calls"
+        ]
+      },
+      {
+        "action": "binning_features",
+        "count": 4,
+        "features": [
+          "tenure_binned",
+          "monthly_charges_binned",
+          "total_charges_binned",
+          "streaming_hours_binned"
+        ]
+      },
+      {
+        "action": "polynomial_log_features",
+        "count": 12,
+        "features": [
+          "senior_citizen_sq",
+          "senior_citizen_log1p",
+          "tenure_sq",
+          "tenure_log1p",
+          "contract_length_sq",
+          "contract_length_log1p",
+          "monthly_charges_sq",
+          "monthly_charges_log1p",
+          "total_charges_sq",
+          "total_charges_log1p",
+          "num_support_calls_sq",
+          "num_support_calls_log1p"
+        ]
+      },
+      {
+        "action": "feature_selection_mi",
+        "features_dropped": 31,
+        "threshold": 0.0
+      },
+      {
+        "action": "drop_highly_correlated",
+        "features_dropped": 8
+      }
+    ],
+    "features_before": 18,
+    "features_after": 68,
+    "new_features_net": 50
+  },
+  "model_search_log": {
+    "all_candidates": [
+      {
+        "name": "SVM",
+        "mean_score": 0.81,
+        "std_score": 0.0,
+        "cv_folds": 2
+      },
+      {
+        "name": "RandomForest",
+        "mean_score": 0.79375,
+        "std_score": 0.00125,
+        "cv_folds": 2
+      },
+      {
+        "name": "GradientBoosting",
+        "mean_score": 0.7875,
+        "std_score": 0.00625,
+        "cv_folds": 2
+      },
+      {
+        "name": "LogisticRegression",
+        "mean_score": 0.78125,
+        "std_score": 0.00625,
+        "cv_folds": 2
+      },
+      {
+        "name": "KNN",
+        "mean_score": 0.76125,
+        "std_score": 0.01,
+        "cv_folds": 2
+      }
+    ],
+    "scoring_metric": "accuracy",
+    "n_candidates": 5,
+    "selected_models": [
+      "SVM",
+      "RandomForest"
+    ]
+  },
+  "optimization_log": {
+    "models_optimized": 2,
+    "results": [
+      {
+        "name": "SVM",
+        "best_params": {
+          "model__C": 0.0745934328572655,
+          "model__gamma": "scale",
+          "model__kernel": "rbf"
+        },
+        "best_score": 0.8100006324177329,
+        "best_std": 0.004750628318729122,
+        "n_trials": 5
+      },
+      {
+        "name": "RandomForest",
+        "best_params": {
+          "n_estimators": 200,
+          "max_depth": 29,
+          "min_samples_split": 15,
+          "min_samples_leaf": 6,
+          "max_features": "sqrt"
+        },
+        "best_score": 0.8068783626470664,
+        "best_std": 0.001016083141141998,
+        "n_trials": 5
+      }
+    ]
+  },
+  "evaluation": {
+    "task_type": "classification",
+    "accuracy": 0.81,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "roc_auc": 0.6358,
+    "confusion_matrix": [
+      [
+        324,
+        0
+      ],
+      [
+        76,
+        0
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.81,
+        "recall": 1.0,
+        "f1-score": 0.8950276243093923,
+        "support": 324.0
+      },
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 76.0
+      },
+      "accuracy": 0.81,
+      "macro avg": {
+        "precision": 0.405,
+        "recall": 0.5,
+        "f1-score": 0.44751381215469616,
+        "support": 400.0
+      },
+      "weighted avg": {
+        "precision": 0.6561,
+        "recall": 0.81,
+        "f1-score": 0.7249723756906077,
+        "support": 400.0
+      }
+    },
+    "learning_curve": {
+      "train_sizes": [
+        106,
+        243,
+        380,
+        517,
+        654,
+        791,
+        928,
+        1066
+      ],
+      "train_mean": [
+        0.8616352201257862,
+        0.8381344307270234,
+        0.8280701754385964,
+        0.8207607994842038,
+        0.8226299694189603,
+        0.8154235145385588,
+        0.8171695402298851,
+        0.8101938711694808
+      ],
+      "train_std": [
+        0.004447212460292751,
+        0.009699681497757861,
+        0.009924305700863804,
+        0.011853498588555927,
+        0.0012484657200729833,
+        0.004499400864741408,
+        0.004340174559480797,
+        0.00044221812456946057
+      ],
+      "val_mean": [
+        0.8100006324177329,
+        0.8100006324177329,
+        0.8100006324177329,
+        0.8100006324177329,
+        0.8100006324177329,
+        0.8100006324177329,
+        0.8100006324177329,
+        0.8100006324177329
+      ],
+      "val_std": [
+        0.0007154989880674254,
+        0.0007154989880674254,
+        0.0007154989880674254,
+        0.0007154989880674254,
+        0.0007154989880674254,
+        0.0007154989880674254,
+        0.0007154989880674254,
+        0.0007154989880674254
+      ]
+    }
+  },
+  "report_path": "C:\\Users\\PC\\OneDrive\\Documents\\New folder\\automl-platform\\reports\\0a6fb5d2_report.html"
+}

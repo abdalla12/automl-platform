@@ -1,0 +1,26 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential \
+    curl \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY config.py .
+COPY pipelines/ pipelines/
+COPY feature_engineering/ feature_engineering/
+COPY model_search/ model_search/
+COPY hyperparameter_optimization/ hyperparameter_optimization/
+COPY evaluation/ evaluation/
+COPY backend/ backend/
+COPY scripts/ scripts/
+
+RUN mkdir -p uploads results reports models mlruns
+
+EXPOSE 8000
+
+CMD ["uvicorn", "backend.main:app", "--host", "0.0.0.0", "--port", "8000"]
